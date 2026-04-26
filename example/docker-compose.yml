@@ -1,0 +1,14 @@
+services:
+  openclaw-agent:
+    image: nikolaik/python-nodejs:python3.11-nodejs20
+    volumes:
+      - ./openclaw-workspace:/workspace
+    working_dir: /workspace
+    command: sleep infinity
+
+  hermes-agent:
+    image: nikolaik/python-nodejs:python3.11-nodejs20
+    volumes:
+      - ./hermes-workspace:/workspace
+    working_dir: /workspace
+    command: sleep infinity

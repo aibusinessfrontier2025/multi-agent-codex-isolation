@@ -1,0 +1,12 @@
+agents:
+  openclaw:
+    workspace: ./openclaw-workspace
+    codex_home: ./codex-openclaw
+    terminal_backend: docker
+    role: automation agent
+
+  hermes:
+    workspace: ./hermes-workspace
+    codex_home: ./codex-hermes
+    terminal_backend: docker
+    role: messaging copilot
